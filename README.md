@@ -184,7 +184,7 @@ transactional tables (Delta Lake or Iceberg), and validation on real data and a 
 ## Repository layout
 
 ```
-pipeline/   rules.yaml, run_pipeline.py, prepare_data.py, retailiq/ (intake, ingest, clean, quality, process, analytics, storage, export)
+pipeline/   rules.yaml, generate_data.py, run_pipeline.py, prepare_data.py, retailiq/ (intake, ingest, clean, quality, process, analytics, storage, export)
 api/        quarantine.js, summary.js, health.js, _data/ (bundled JSON)
 src/        React app (pages/, charts.tsx, data.ts, explain.ts, styles.css)
 public/data meta.json, analytics.json, cube.json, quarantine.json
